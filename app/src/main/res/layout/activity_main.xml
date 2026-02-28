@@ -37,7 +37,7 @@
             android:orientation="vertical"
             android:padding="16dp">
 
-            <!-- Card 1: City Selection -->
+            <!-- City Selection -->
             <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -68,7 +68,7 @@
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
-            <!-- Card 2: Period Selection -->
+            <!-- Period Selection -->
             <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
